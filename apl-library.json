@@ -1,0 +1,20 @@
+{
+  "name": "llm_skeleton",
+  "package": "llm-skeleton",
+  "version": "1.0.0",
+  "title": "مكتبة llm_skeleton للغة APL",
+  "description": "مكتبة llm_skeleton للغة APL. كلمات عربية للغة APL تلف حزمة llm_skeleton.",
+  "entry": "llm_skeleton_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llm-skeleton"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llm_skeleton"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llm_skeleton"
+}
